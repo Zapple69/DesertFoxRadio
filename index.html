@@ -258,17 +258,22 @@
     <div class="now-playing-block">
       <div class="now-playing-info">
         <div class="np-label">Now playing</div>
-        <div class="np-title" id="npTitle">10 Underground</div>
+        <div class="np-title" id="npTitle">10 Underground Live</div>
       </div>
       <iframe id="mainPlayerFrame" height="120" allow="autoplay" frameborder="0"
-        src="https://www.mixcloud.com/widget/iframe/?hide_cover=1&light=0&feed=%2FDesertFoxRadio%2F10-underground_-desert-fox-radio%2F"></iframe>
+        src="https://www.mixcloud.com/widget/iframe/?hide_cover=1&light=0&feed=%2FDesertFoxRadio%2F10-under-ground-live-_desert-fox-radio-20261204-103237%2F"></iframe>
       <div class="player-status" id="playerStatus"></div>
     </div>
 
     <div class="episode-list">
       <div class="episode-card">
+        <div class="episode-meta">10 Underground Live</div>
+        <div class="episode-date">Latest broadcast — Dec 4, 2026</div>
+        <iframe height="120" src="https://www.mixcloud.com/widget/iframe/?hide_cover=1&light=0&feed=%2FDesertFoxRadio%2F10-under-ground-live-_desert-fox-radio-20261204-103237%2F" frameborder="0"></iframe>
+      </div>
+      <div class="episode-card">
         <div class="episode-meta">10 Underground</div>
-        <div class="episode-date">Latest broadcast</div>
+        <div class="episode-date">Previous broadcast</div>
         <iframe height="120" src="https://www.mixcloud.com/widget/iframe/?hide_cover=1&light=0&feed=%2FDesertFoxRadio%2F10-underground_-desert-fox-radio%2F" frameborder="0"></iframe>
       </div>
       <div class="episode-card">
@@ -409,6 +414,7 @@
 
   // ---- Playlist player (Latest / Auto-Advance) ----
   const PLAYLIST = [
+    {feed: '/DesertFoxRadio/10-under-ground-live-_desert-fox-radio-20261204-103237/', title: '10 Underground Live'},
     {feed: '/DesertFoxRadio/10-underground_-desert-fox-radio/', title: '10 Underground'},
     {feed: '/DesertFoxRadio/alma_desert-fox-radio/', title: 'Alma'},
     {feed: '/DesertFoxRadio/editions-of-you-desert-fox-radio/', title: 'Editions of You'},
